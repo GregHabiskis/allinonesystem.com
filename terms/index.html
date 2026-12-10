@@ -5,68 +5,131 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Terms of Service | All In One System</title>
     <meta name="description" content="Read the Terms of Service for All In One System. Understand the rules and guidelines for using our website and services.">
-    
+    <meta name="theme-color" content="#FAF7F2">
+
+    <script>document.documentElement.classList.add('js');</script>
+
     <!-- Favicons -->
     <link rel="icon" type="image/svg+xml" href="/systeme-io-favicon.svg">
     <link rel="alternate icon" href="/systeme-io-favicon.svg">
-    
+
+    <!-- Fonts: Plus Jakarta Sans (text) + Instrument Serif italic (accent) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
     <!-- Performance: Preload critical assets -->
     <link rel="preload" href="/dist/output.css" as="style">
-    
+    <link rel="preconnect" href="https://unpkg.com">
+
     <!-- Pre-compiled Tailwind CSS (Purged & Minified) -->
     <link href="/dist/output.css" rel="stylesheet">
+
+    <!-- Lucide Icons (Optimized with defer) -->
+    <script src="https://unpkg.com/lucide@latest" defer></script>
 </head>
-<body class="bg-white text-slate-900 font-sans antialiased">
-    <div class="max-w-3xl mx-auto px-6 py-12">
-        <div class="flex justify-center mb-8">
-            <a href="/" aria-label="Home" class="flex items-center">
-                <span class="font-bold text-2xl tracking-tight text-[#0077cc]">systeme.io</span>
+<body class="bg-paper text-ink font-sans antialiased">
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <header class="sticky top-0 z-50 border-b border-line bg-paper/90 backdrop-blur-md">
+        <div class="shell flex min-h-16 items-center justify-between gap-4 py-2">
+            <a href="/" aria-label="All In One System — home" class="inline-flex min-h-11 items-center rounded-full text-[22px] font-extrabold tracking-[-0.03em] text-ink">
+                systeme<span class="text-primary">.io</span>
+            </a>
+
+            <nav aria-label="Primary" class="hidden items-center gap-1 md:flex">
+                <a href="/#benefits" class="inline-flex min-h-11 items-center rounded-full px-4 text-sm font-semibold text-muted transition-colors hover:text-ink">Benefits</a>
+                <a href="/#compare" class="inline-flex min-h-11 items-center rounded-full px-4 text-sm font-semibold text-muted transition-colors hover:text-ink">Compare</a>
+                <a href="/#faq" class="inline-flex min-h-11 items-center rounded-full px-4 text-sm font-semibold text-muted transition-colors hover:text-ink">FAQ</a>
+            </nav>
+
+            <a href="https://systeme.io/?sa=sa026732428704f7f89104d6c40e1fbcbc2a0f073a" target="_blank" rel="noopener noreferrer" class="btn-primary btn-primary-sm btn-gpu shrink-0">
+                Get free account
+                <i data-lucide="arrow-up-right" width="18" height="18" aria-hidden="true"></i>
             </a>
         </div>
-        <a href="/" class="text-primary hover:underline mb-8 inline-block font-medium">&larr; Back to Home</a>
-        
-        <h1 class="text-3xl md:text-4xl font-bold mb-2">Terms of Service</h1>
-        <p class="text-slate-700 mb-8">Last Updated: March 2026</p>
+    </header>
 
-        <div class="space-y-8 text-slate-800 leading-relaxed">
-            <section>
-                <h2 class="text-2xl font-semibold text-slate-900 mb-4">1. Acceptance of Terms</h2>
-                <p>By accessing and using https://allinonesystem.online (the "Website"), you accept and agree to be bound by the terms and provision of this agreement. In addition, when using this Website's particular services, you shall be subject to any posted guidelines or rules applicable to such services. Any participation in this service will constitute acceptance of this agreement. If you do not agree to abide by the above, please do not use this service.</p>
-            </section>
+    <main id="main" class="shell-narrow py-12 sm:py-16">
+        <a href="/" class="inline-flex min-h-11 items-center gap-2 rounded-full text-sm font-bold text-primary transition-colors hover:text-primary-hover">
+            <i data-lucide="arrow-left" width="18" height="18" aria-hidden="true"></i>
+            Back to Home
+        </a>
 
-            <section>
-                <h2 class="text-2xl font-semibold text-slate-900 mb-4">2. Use of the Site & Rules</h2>
-                <p class="mb-4">You agree to use the Website only for lawful purposes and in a way that does not infringe the rights of, restrict or inhibit anyone else's use and enjoyment of the Website. Prohibited behavior includes:</p>
-                <ul class="list-disc pl-6 space-y-2">
-                    <li>Harassing or causing distress or inconvenience to any other user.</li>
-                    <li>Transmitting obscene or offensive content.</li>
-                    <li>Disrupting the normal flow of dialogue within our Website.</li>
-                    <li>Attempting to gain unauthorized access to our servers or networks.</li>
-                </ul>
-            </section>
+        <div class="legal-body mt-4">
+            <h1 class="text-4xl font-extrabold tracking-[-0.03em] text-ink sm:text-5xl">Terms of Service</h1>
+            <p class="mt-3 font-semibold text-muted">Last Updated: March 2026</p>
 
-            <section>
-                <h2 class="text-2xl font-semibold text-slate-900 mb-4">3. Intellectual Property</h2>
-                <p>The Website and its original content, features, and functionality are owned by All In One System and are protected by international copyright, trademark, patent, trade secret, and other intellectual property or proprietary rights laws. You may not reproduce, distribute, modify, create derivative works of, publicly display, publicly perform, republish, download, store, or transmit any of the material on our Website without our prior written consent.</p>
-            </section>
+            <div class="mt-10 space-y-10 leading-8 text-ink-soft">
+                <section aria-labelledby="s1">
+                    <h2 id="s1" class="mb-4 text-2xl font-extrabold tracking-tight text-ink">1. Acceptance of Terms</h2>
+                    <p>By accessing and using https://allinonesystem.online (the "Website"), you accept and agree to be bound by the terms and provision of this agreement. In addition, when using this Website's particular services, you shall be subject to any posted guidelines or rules applicable to such services. Any participation in this service will constitute acceptance of this agreement. If you do not agree to abide by the above, please do not use this service.</p>
+                </section>
 
-            <section>
-                <h2 class="text-2xl font-semibold text-slate-900 mb-4">4. Limitation of Liability</h2>
-                <p>In no event shall All In One System, nor its directors, employees, partners, agents, suppliers, or affiliates, be liable for any indirect, incidental, special, consequential or punitive damages, including without limitation, loss of profits, data, use, goodwill, or other intangible losses, resulting from (i) your access to or use of or inability to access or use the Service; (ii) any conduct or content of any third party on the Service; (iii) any content obtained from the Service; and (iv) unauthorized access, use or alteration of your transmissions or content, whether based on warranty, contract, tort (including negligence) or any other legal theory, whether or not we have been informed of the possibility of such damage, and even if a remedy set forth herein is found to have failed of its essential purpose.</p>
-            </section>
+                <section aria-labelledby="s2">
+                    <h2 id="s2" class="mb-4 text-2xl font-extrabold tracking-tight text-ink">2. Use of the Site &amp; Rules</h2>
+                    <p class="mb-4">You agree to use the Website only for lawful purposes and in a way that does not infringe the rights of, restrict or inhibit anyone else's use and enjoyment of the Website. Prohibited behavior includes:</p>
+                    <ul class="list-disc space-y-2 pl-6 marker:text-primary">
+                        <li>Harassing or causing distress or inconvenience to any other user.</li>
+                        <li>Transmitting obscene or offensive content.</li>
+                        <li>Disrupting the normal flow of dialogue within our Website.</li>
+                        <li>Attempting to gain unauthorized access to our servers or networks.</li>
+                    </ul>
+                </section>
 
-            <section>
-                <h2 class="text-2xl font-semibold text-slate-900 mb-4">5. Governing Law</h2>
-                <p>These Terms shall be governed and construed in accordance with the laws of the jurisdiction in which All In One System operates, without regard to its conflict of law provisions. Our failure to enforce any right or provision of these Terms will not be considered a waiver of those rights.</p>
-            </section>
+                <section aria-labelledby="s3">
+                    <h2 id="s3" class="mb-4 text-2xl font-extrabold tracking-tight text-ink">3. Intellectual Property</h2>
+                    <p>The Website and its original content, features, and functionality are owned by All In One System and are protected by international copyright, trademark, patent, trade secret, and other intellectual property or proprietary rights laws. You may not reproduce, distribute, modify, create derivative works of, publicly display, publicly perform, republish, download, store, or transmit any of the material on our Website without our prior written consent.</p>
+                </section>
 
-            <section class="bg-slate-50 p-6 rounded-lg border border-slate-200 mt-8">
-                <h2 class="text-xl font-semibold text-slate-900 mb-2">Meta Brand Disclaimer</h2>
-                <p class="text-sm text-slate-600 font-semibold">
-                    This site is not a part of the Facebook website or Facebook Inc. Additionally, This site is NOT endorsed by Facebook in any way. FACEBOOK is a trademark of FACEBOOK, Inc.
-                </p>
-            </section>
+                <section aria-labelledby="s4">
+                    <h2 id="s4" class="mb-4 text-2xl font-extrabold tracking-tight text-ink">4. Limitation of Liability</h2>
+                    <p>In no event shall All In One System, nor its directors, employees, partners, agents, suppliers, or affiliates, be liable for any indirect, incidental, special, consequential or punitive damages, including without limitation, loss of profits, data, use, goodwill, or other intangible losses, resulting from (i) your access to or use of or inability to access or use the Service; (ii) any conduct or content of any third party on the Service; (iii) any content obtained from the Service; and (iv) unauthorized access, use or alteration of your transmissions or content, whether based on warranty, contract, tort (including negligence) or any other legal theory, whether or not we have been informed of the possibility of such damage, and even if a remedy set forth herein is found to have failed of its essential purpose.</p>
+                </section>
+
+                <section aria-labelledby="s5">
+                    <h2 id="s5" class="mb-4 text-2xl font-extrabold tracking-tight text-ink">5. Governing Law</h2>
+                    <p>These Terms shall be governed and construed in accordance with the laws of the jurisdiction in which All In One System operates, without regard to its conflict of law provisions. Our failure to enforce any right or provision of these Terms will not be considered a waiver of those rights.</p>
+                </section>
+
+                <section aria-labelledby="s6" class="rounded-3xl border border-line bg-surface p-6 shadow-card sm:p-8">
+                    <h2 id="s6" class="mb-2 text-xl font-extrabold tracking-tight text-ink">Meta Brand Disclaimer</h2>
+                    <p class="text-sm font-semibold leading-7 text-muted">
+                        This site is not a part of the Facebook website or Facebook Inc. Additionally, This site is NOT endorsed by Facebook in any way. FACEBOOK is a trademark of FACEBOOK, Inc.
+                    </p>
+                </section>
+            </div>
         </div>
-    </div>
+    </main>
+
+    <footer class="border-t border-line bg-cream">
+        <div class="shell flex flex-col items-center py-14 text-center">
+            <a href="/" aria-label="All In One System — home" class="inline-flex min-h-11 items-center rounded-full text-[22px] font-extrabold tracking-[-0.03em] text-ink">
+                systeme<span class="text-primary">.io</span>
+            </a>
+
+            <nav class="mt-4 flex flex-wrap items-center justify-center gap-1" aria-label="Footer Navigation">
+                <a href="/privacy" class="inline-flex min-h-11 items-center rounded-full px-4 text-sm font-semibold text-muted transition-colors hover:text-ink">Privacy Policy</a>
+                <a href="/terms" class="inline-flex min-h-11 items-center rounded-full px-4 text-sm font-semibold text-muted transition-colors hover:text-ink">Terms of Service</a>
+                <a href="/contact" class="inline-flex min-h-11 items-center rounded-full px-4 text-sm font-semibold text-muted transition-colors hover:text-ink">Contact Us</a>
+            </nav>
+
+            <p class="mt-6 text-sm font-semibold text-ink">&copy; 2026 All In One System. All Rights Reserved.</p>
+
+            <div class="mt-8 max-w-3xl space-y-3 text-left text-xs leading-6 text-muted">
+                <p>
+                    <strong class="text-ink-soft">Affiliate &amp; Platform Disclosure:</strong> This is an independent affiliate site and is not part of the official <a href="https://systeme.io/?sa=sa026732428704f7f89104d6c40e1fbcbc2a0f073a" target="_blank" rel="noopener noreferrer" class="font-semibold text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">Systeme.io</a> company. Some links on this page may be affiliate links, meaning we may receive a commission if you choose to make a purchase through them at no extra cost to you.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            if (window.lucide) {
+                lucide.createIcons();
+            }
+        });
+    </script>
 </body>
 </html>

@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "project": {
+    "name": "react-example",
+    "productType": null,
+    "stack": [
+      "react",
+      "tailwind-v4",
+      "vite"
+    ]
+  },
+  "sources": {
+    "tokens": [
+      "src/index.css"
+    ],
+    "components": [],
+    "assets": [],
+    "instructions": []
+  },
+  "design": {
+    "colorMode": "unknown",
+    "colors": {},
+    "typography": {},
+    "spacing": {},
+    "radius": {},
+    "shadows": {},
+    "motion": {},
+    "density": "unknown"
+  },
+  "components": {
+    "installed": [],
+    "preferredPrimitives": [],
+    "patterns": []
+  },
+  "constraints": {
+    "must": [],
+    "avoid": []
+  },
+  "decisions": [
+    {
+      "decision": "Minimal gorgeous redesign: warm paper #FAF7F2 + ink #16191D + Systeme blue deepened to #0063AB (AA), Plus Jakarta Sans with Instrument Serif italic accents, hairline borders, 8pt spacing rhythm, soft layered shadows on cards/CTAs only.",
+      "source": "User request 2026-12-10 (ui/ux skills, shadcn/21st patterns, minimalistic gorgeous). Patterns adapted from 21st search: Feature Comparison Table #21218, Section CTA #19343; ui-ux-pro-max design-system (variance 3, motion 3, density 3)."
+    }
+  ],
+  "evidence": [
+    {
+      "fact": "design.tokens",
+      "source": "src/index.css"
+    },
+    {
+      "fact": "project.stack:react",
+      "source": "package.json"
+    },
+    {
+      "fact": "project.stack:tailwind-v4",
+      "source": "package.json"
+    },
+    {
+      "fact": "project.stack:vite",
+      "source": "package.json"
+    }
+  ],
+  "generatedAt": "2026-12-10T08:53:04.877Z"
+}

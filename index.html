@@ -5,10 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>All In One System (Free Forever) | Build Your Business for $0/mo</title>
     <meta name="description" content="Replace ClickFunnels, Mailchimp, and Teachable with one simple tool. Build your entire business for free with Systeme.io. No credit card required.">
+    <meta name="theme-color" content="#FAF7F2">
+
+    <script>document.documentElement.classList.add('js');</script>
 
     <!-- Favicons -->
     <link rel="icon" type="image/svg+xml" href="/systeme-io-favicon.svg">
     <link rel="alternate icon" href="/systeme-io-favicon.svg">
+
+    <!-- Fonts: Plus Jakarta Sans (text) + Instrument Serif italic (accent) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- Performance: Preload critical assets -->
     <link rel="preload" href="/dist/output.css" as="style">
@@ -20,167 +28,345 @@
     <!-- Lucide Icons (Optimized with defer) -->
     <script src="https://unpkg.com/lucide@latest" defer></script>
 </head>
-<body class="bg-white text-slate-900 font-sans antialiased selection:bg-sky-100 overflow-x-hidden">
-    <!-- Top Banner -->
-    <div class="bg-slate-50 border-b border-slate-100 py-2 text-center px-4 min-h-[37px]">
-        <p class="text-sm font-medium text-slate-700">
-            Free Forever — No credit card required
-        </p>
-    </div>
+<body class="bg-paper text-ink font-sans antialiased overflow-x-hidden">
+    <a href="#main" class="skip-link">Skip to content</a>
 
-    <!-- Navigation -->
-    <nav class="px-6 py-4 flex justify-center max-w-5xl mx-auto min-h-[64px]">
-        <a href="/" aria-label="Home" class="flex items-center">
-            <span class="font-bold text-2xl tracking-tight text-primary">systeme.io</span>
-        </a>
-    </nav>
+    <!-- Sticky minimal header -->
+    <header class="sticky top-0 z-50 border-b border-line bg-paper/90 backdrop-blur-md">
+        <div class="shell flex min-h-16 items-center justify-between gap-4 py-2">
+            <a href="/" aria-label="All In One System — home" class="inline-flex min-h-11 items-center rounded-full text-[22px] font-extrabold tracking-[-0.03em] text-ink">
+                systeme<span class="text-primary">.io</span>
+            </a>
 
-    <main class="max-w-5xl mx-auto px-6">
-        <!-- Hero Section -->
-        <section class="py-12 md:py-24 text-center flex flex-col items-center">
-            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-slate-900 leading-tight mb-6 max-w-3xl">
-                Build Your Entire Business for <span class="text-primary">$0/mo.</span>
-            </h1>
-            <p class="text-lg md:text-xl text-slate-700 mb-10 max-w-2xl leading-relaxed">
-                Replace ClickFunnels, Mailchimp, and Teachable with one simple tool.
-            </p>
+            <nav aria-label="Primary" class="hidden items-center gap-1 md:flex">
+                <a href="#benefits" class="inline-flex min-h-11 items-center rounded-full px-4 text-sm font-semibold text-muted transition-colors hover:text-ink">Benefits</a>
+                <a href="#compare" class="inline-flex min-h-11 items-center rounded-full px-4 text-sm font-semibold text-muted transition-colors hover:text-ink">Compare</a>
+                <a href="#faq" class="inline-flex min-h-11 items-center rounded-full px-4 text-sm font-semibold text-muted transition-colors hover:text-ink">FAQ</a>
+            </nav>
 
-            <div class="flex flex-col items-center w-full max-w-md">
-                <a
-                    href="https://systeme.io/?sa=sa026732428704f7f89104d6c40e1fbcbc2a0f073a"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="btn-gpu w-full bg-primary hover:bg-primaryHover text-white font-semibold text-base sm:text-lg py-4 px-4 sm:px-8 rounded-lg shadow-lg hover:shadow-xl flex items-center justify-center min-h-[60px] whitespace-normal text-center"
-                >
-                    Get Your Free Account Now
-                </a>
-                <span class="text-[10px] text-slate-600 mt-2">* (Partner Link)</span>
+            <a href="https://systeme.io/?sa=sa026732428704f7f89104d6c40e1fbcbc2a0f073a" target="_blank" rel="noopener noreferrer" class="btn-primary btn-primary-sm btn-gpu shrink-0">
+                Get free account
+                <i data-lucide="arrow-up-right" width="18" height="18" aria-hidden="true"></i>
+            </a>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- Hero -->
+        <section class="relative overflow-hidden">
+            <div class="dot-grid pointer-events-none absolute inset-0" aria-hidden="true"></div>
+            <div class="shell relative flex flex-col items-center py-16 text-center sm:py-24 lg:py-28">
+                <h1 class="rise max-w-4xl text-balance text-5xl font-extrabold leading-[1.02] tracking-[-0.04em] text-ink sm:text-6xl lg:text-7xl">
+                    Build your entire business for
+                    <span class="font-serif text-[1.14em] font-normal italic leading-none tracking-normal text-primary">$0/mo.</span>
+                </h1>
+
+                <p class="rise mt-6 max-w-2xl text-balance text-lg leading-relaxed text-muted sm:text-xl" style="animation-delay: 90ms">
+                    Replace ClickFunnels, Mailchimp, and Teachable with one simple tool — funnels, email, websites, and courses in a single place.
+                </p>
+
+                <div class="rise mt-10 flex w-full max-w-md flex-col items-center" style="animation-delay: 180ms">
+                    <a
+                        href="https://systeme.io/?sa=sa026732428704f7f89104d6c40e1fbcbc2a0f073a"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn-primary btn-gpu w-full sm:w-auto sm:min-w-80"
+                    >
+                        Get your free account
+                        <i data-lucide="arrow-right" width="20" height="20" aria-hidden="true"></i>
+                    </a>
+                    <span class="partner-note">* (Partner Link)</span>
+                </div>
+
+                <ul class="rise mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm font-semibold text-ink-soft" style="animation-delay: 270ms">
+                    <li class="flex items-center gap-1.5">
+                        <i data-lucide="check" width="16" height="16" class="text-primary" aria-hidden="true"></i>
+                        No credit card required
+                    </li>
+                    <li class="flex items-center gap-1.5">
+                        <i data-lucide="check" width="16" height="16" class="text-primary" aria-hidden="true"></i>
+                        Free forever plan
+                    </li>
+                    <li class="flex items-center gap-1.5">
+                        <i data-lucide="check" width="16" height="16" class="text-primary" aria-hidden="true"></i>
+                        24/7 support
+                    </li>
+                </ul>
             </div>
         </section>
 
-        <!-- Social Proof -->
-        <section class="py-8 border-y border-slate-100 text-center min-h-[73px]">
-            <p class="text-slate-700 font-medium">
-                Join <span class="text-slate-900 font-bold">500,000+</span> entrepreneurs using this system.
-            </p>
+        <!-- Everything it replaces -->
+        <section aria-label="Tools this replaces" class="shell">
+            <div class="reveal flex flex-col items-center justify-center gap-5 rounded-3xl border border-line bg-surface px-6 py-8 shadow-card sm:flex-row sm:gap-8">
+                <p class="shrink-0 text-base font-extrabold tracking-tight text-ink">One login replaces</p>
+                <ul class="flex flex-wrap items-center justify-center gap-2">
+                    <li><span class="inline-flex min-h-11 items-center rounded-full border border-line bg-paper px-4 py-1 text-sm font-bold text-muted">ClickFunnels</span></li>
+                    <li><span class="inline-flex min-h-11 items-center rounded-full border border-line bg-paper px-4 py-1 text-sm font-bold text-muted">Mailchimp</span></li>
+                    <li><span class="inline-flex min-h-11 items-center rounded-full border border-line bg-paper px-4 py-1 text-sm font-bold text-muted">Teachable</span></li>
+                    <li><span class="inline-flex min-h-11 items-center rounded-full border border-line bg-paper px-4 py-1 text-sm font-bold text-muted">HubSpot</span></li>
+                </ul>
+            </div>
         </section>
 
-        <!-- Benefits Section -->
-        <section class="py-16 md:py-24" aria-labelledby="benefits-heading">
-            <h2 id="benefits-heading" class="sr-only">Our Benefits</h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-                <div class="flex flex-col items-center text-center p-6 rounded-2xl bg-slate-50">
-                    <div class="icon-placeholder w-12 h-12 bg-sky-100 text-primary rounded-full flex items-center justify-center mb-4">
+        <!-- Social proof -->
+        <section class="shell py-16 text-center sm:py-20">
+            <div class="reveal flex flex-col items-center gap-3">
+                <p class="text-6xl font-extrabold tracking-[-0.04em] text-ink sm:text-7xl">500,000+</p>
+                <p class="max-w-md text-balance text-lg font-semibold leading-relaxed text-muted">entrepreneurs using this system. Join them and build yours for free.</p>
+            </div>
+        </section>
+
+        <!-- Benefits -->
+        <section id="benefits" class="shell scroll-mt-24 py-16 sm:py-20" aria-labelledby="benefits-heading">
+            <div class="reveal mx-auto mb-12 max-w-2xl text-center">
+                <h2 id="benefits-heading" class="text-balance text-4xl font-extrabold tracking-[-0.03em] text-ink sm:text-5xl">Everything you need, in one place</h2>
+                <p class="mt-4 text-balance text-lg leading-relaxed text-muted">Funnels, email, websites, and courses — without stitching together four subscriptions.</p>
+            </div>
+
+            <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+                <article class="reveal rounded-3xl border border-line bg-surface p-8 shadow-card transition duration-200 hover:-translate-y-1 hover:shadow-lift">
+                    <div class="icon-chip mb-6">
                         <i data-lucide="credit-card" width="24" height="24" aria-hidden="true"></i>
                     </div>
-                    <h3 class="font-bold text-lg mb-2">No Credit Card</h3>
-                    <p class="text-slate-700 text-sm">Start for free and never pay unless you want to upgrade.</p>
-                </div>
+                    <h3 class="mb-2 text-xl font-bold tracking-tight text-ink">No Credit Card</h3>
+                    <p class="leading-relaxed text-muted">Start for free and never pay unless you want to upgrade.</p>
+                </article>
 
-                <div class="flex flex-col items-center text-center p-6 rounded-2xl bg-slate-50">
-                    <div class="icon-placeholder w-12 h-12 bg-sky-100 text-primary rounded-full flex items-center justify-center mb-4">
+                <article class="reveal rounded-3xl border border-line bg-surface p-8 shadow-card transition duration-200 hover:-translate-y-1 hover:shadow-lift" style="transition-delay: 60ms">
+                    <div class="icon-chip mb-6">
                         <i data-lucide="mail" width="24" height="24" aria-hidden="true"></i>
                     </div>
-                    <h3 class="font-bold text-lg mb-2">Unlimited Emails</h3>
-                    <p class="text-slate-700 text-sm">Send as many emails as you want to your contacts.</p>
-                </div>
+                    <h3 class="mb-2 text-xl font-bold tracking-tight text-ink">Unlimited Emails</h3>
+                    <p class="leading-relaxed text-muted">Send as many emails as you want to your contacts.</p>
+                </article>
 
-                <div class="flex flex-col items-center text-center p-6 rounded-2xl bg-slate-50">
-                    <div class="icon-placeholder w-12 h-12 bg-sky-100 text-primary rounded-full flex items-center justify-center mb-4">
+                <article class="reveal rounded-3xl border border-line bg-surface p-8 shadow-card transition duration-200 hover:-translate-y-1 hover:shadow-lift" style="transition-delay: 120ms">
+                    <div class="icon-chip mb-6">
                         <i data-lucide="layout-template" width="24" height="24" aria-hidden="true"></i>
                     </div>
-                    <h3 class="font-bold text-lg mb-2">Drag & Drop</h3>
-                    <p class="text-slate-700 text-sm">Build funnels and websites easily with our visual editor.</p>
-                </div>
+                    <h3 class="mb-2 text-xl font-bold tracking-tight text-ink">Drag &amp; Drop</h3>
+                    <p class="leading-relaxed text-muted">Build funnels and websites easily with our visual editor.</p>
+                </article>
 
-                <div class="flex flex-col items-center text-center p-6 rounded-2xl bg-slate-50">
-                    <div class="icon-placeholder w-12 h-12 bg-sky-100 text-primary rounded-full flex items-center justify-center mb-4">
+                <article class="reveal rounded-3xl border border-line bg-surface p-8 shadow-card transition duration-200 hover:-translate-y-1 hover:shadow-lift" style="transition-delay: 180ms">
+                    <div class="icon-chip mb-6">
                         <i data-lucide="headphones" width="24" height="24" aria-hidden="true"></i>
                     </div>
-                    <h3 class="font-bold text-lg mb-2">24/7 Support</h3>
-                    <p class="text-slate-700 text-sm">Our team is always here to help you succeed.</p>
+                    <h3 class="mb-2 text-xl font-bold tracking-tight text-ink">24/7 Support</h3>
+                    <p class="leading-relaxed text-muted">Our team is always here to help you succeed.</p>
+                </article>
+            </div>
+
+            <!-- Included in one free account -->
+            <div class="reveal mt-5 flex flex-col gap-8 rounded-3xl border border-line bg-cream p-8 sm:p-10 lg:flex-row lg:items-center lg:justify-between">
+                <div class="max-w-md">
+                    <h3 class="text-2xl font-extrabold tracking-tight text-ink">Inside your free account</h3>
+                    <p class="mt-2 leading-relaxed text-muted">The essentials most businesses pay for separately, kept together in one simple dashboard.</p>
+                </div>
+                <ul class="grid grid-cols-1 gap-x-10 gap-y-3 text-base font-bold text-ink sm:grid-cols-2">
+                    <li class="flex min-h-11 items-center gap-2.5">
+                        <i data-lucide="check" width="18" height="18" class="shrink-0 text-primary" aria-hidden="true"></i>
+                        Sales funnels
+                    </li>
+                    <li class="flex min-h-11 items-center gap-2.5">
+                        <i data-lucide="check" width="18" height="18" class="shrink-0 text-primary" aria-hidden="true"></i>
+                        Email marketing
+                    </li>
+                    <li class="flex min-h-11 items-center gap-2.5">
+                        <i data-lucide="check" width="18" height="18" class="shrink-0 text-primary" aria-hidden="true"></i>
+                        Websites &amp; pages
+                    </li>
+                    <li class="flex min-h-11 items-center gap-2.5">
+                        <i data-lucide="check" width="18" height="18" class="shrink-0 text-primary" aria-hidden="true"></i>
+                        Online courses
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Comparison -->
+        <section id="compare" class="scroll-mt-24 border-y border-line bg-surface/60">
+            <div class="shell py-16 sm:py-24">
+                <div class="reveal mx-auto mb-12 max-w-2xl text-center">
+                    <h2 class="text-balance text-4xl font-extrabold tracking-[-0.03em] text-ink sm:text-5xl">Stop paying for multiple tools</h2>
+                    <p class="mt-4 text-balance text-lg leading-relaxed text-muted">Separate subscriptions add up fast. Here is what they cost beside Systeme.io.</p>
+                </div>
+
+                <div class="reveal mx-auto max-w-3xl overflow-hidden rounded-[2rem] border border-line-strong bg-surface shadow-lift">
+                    <table class="w-full table-fixed border-collapse text-left">
+                        <caption class="sr-only">Monthly price comparison: ClickFunnels, Mailchimp, and HubSpot versus Systeme.io at $0 per month</caption>
+                        <colgroup>
+                            <col class="w-[36%]">
+                            <col class="w-[32%]">
+                            <col class="w-[32%]">
+                        </colgroup>
+                        <thead>
+                            <tr class="bg-paper">
+                                <th scope="col" class="px-3 py-5 text-xs font-extrabold uppercase tracking-wide text-ink-soft sm:px-8 sm:text-sm">Tool</th>
+                                <th scope="col" class="px-3 py-5 text-center text-xs font-extrabold uppercase tracking-wide text-ink-soft sm:px-8 sm:text-sm">Their price</th>
+                                <th scope="col" class="bg-primary-soft px-3 py-5 text-center text-xs font-extrabold uppercase tracking-wide text-primary sm:px-8 sm:text-sm">Systeme.io</th>
+                            </tr>
+                        </thead>
+                        <tbody class="text-sm sm:text-base">
+                            <tr class="border-t border-line">
+                                <th scope="row" class="px-3 py-5 font-bold text-ink sm:px-8">ClickFunnels</th>
+                                <td class="px-3 py-5 text-center text-muted line-through decoration-muted/60 sm:px-8">$147/mo</td>
+                                <td class="bg-primary-soft/60 px-3 py-5 text-center font-extrabold text-primary sm:px-8">
+                                    <span class="inline-flex items-center justify-center gap-1.5 whitespace-nowrap">
+                                        <i data-lucide="check" width="16" height="16" aria-hidden="true"></i>$0/mo
+                                    </span>
+                                </td>
+                            </tr>
+                            <tr class="border-t border-line">
+                                <th scope="row" class="px-3 py-5 font-bold text-ink sm:px-8">Mailchimp</th>
+                                <td class="px-3 py-5 text-center text-muted line-through decoration-muted/60 sm:px-8">$20/mo</td>
+                                <td class="bg-primary-soft/60 px-3 py-5 text-center font-extrabold text-primary sm:px-8">
+                                    <span class="inline-flex items-center justify-center gap-1.5 whitespace-nowrap">
+                                        <i data-lucide="check" width="16" height="16" aria-hidden="true"></i>$0/mo
+                                    </span>
+                                </td>
+                            </tr>
+                            <tr class="border-t border-line">
+                                <th scope="row" class="px-3 py-5 font-bold text-ink sm:px-8">HubSpot</th>
+                                <td class="px-3 py-5 text-center text-muted line-through decoration-muted/60 sm:px-8">$20+/mo</td>
+                                <td class="bg-primary-soft/60 px-3 py-5 text-center font-extrabold text-primary sm:px-8">
+                                    <span class="inline-flex items-center justify-center gap-1.5 whitespace-nowrap">
+                                        <i data-lucide="check" width="16" height="16" aria-hidden="true"></i>$0/mo
+                                    </span>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p class="border-t border-line bg-paper px-6 py-5 text-center text-sm font-semibold text-muted">
+                        Paying for all three? That&rsquo;s <span class="font-extrabold text-ink">$187+/mo</span> — before you sell a thing.
+                    </p>
+                </div>
+
+                <div class="reveal mt-10 flex flex-col items-center">
+                    <a
+                        href="https://systeme.io/?sa=sa026732428704f7f89104d6c40e1fbcbc2a0f073a"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn-primary btn-gpu w-full sm:w-auto sm:min-w-80"
+                    >
+                        Get started for free
+                        <i data-lucide="arrow-right" width="20" height="20" aria-hidden="true"></i>
+                    </a>
+                    <span class="partner-note">* (Partner Link)</span>
                 </div>
             </div>
         </section>
 
-        <!-- The "Killers" Section -->
-        <section class="py-16 md:py-24 border-t border-slate-100">
-            <h2 class="text-3xl font-bold text-center mb-12">Stop Paying For Multiple Tools</h2>
+        <!-- FAQ -->
+        <section id="faq" class="shell scroll-mt-24 py-16 sm:py-24" aria-labelledby="faq-heading">
+            <div class="reveal mx-auto max-w-3xl">
+                <h2 id="faq-heading" class="text-center text-4xl font-extrabold tracking-[-0.03em] text-ink sm:text-5xl">Questions, answered</h2>
 
-            <div class="max-w-2xl mx-auto bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
-                <div class="grid grid-cols-3 bg-slate-50 p-4 border-b border-slate-200 font-semibold text-sm text-slate-700">
-                    <div class="col-span-1">Tool</div>
-                    <div class="text-center">Their Price</div>
-                    <div class="text-center text-primary">Systeme.io</div>
-                </div>
+                <div class="mt-12 divide-y divide-line rounded-3xl border border-line bg-surface shadow-card">
+                    <details class="faq px-6 sm:px-8">
+                        <summary class="flex min-h-14 cursor-pointer items-center justify-between gap-4 py-5 text-left text-base font-bold text-ink sm:text-lg">
+                            Is Systeme.io really free?
+                            <i data-lucide="chevron-down" width="20" height="20" class="faq-chevron shrink-0 text-primary" aria-hidden="true"></i>
+                        </summary>
+                        <p class="pb-6 leading-relaxed text-muted">Yes — you can start on the free plan, which is $0/mo, and no credit card is required. You only pay if you choose to upgrade.</p>
+                    </details>
 
-                <div class="grid grid-cols-3 p-4 border-b border-slate-100 items-center">
-                    <div class="font-medium">ClickFunnels</div>
-                    <div class="text-center text-slate-600 line-through">$147/mo</div>
-                    <div class="text-center font-bold text-primary">$0/mo</div>
-                </div>
+                    <details class="faq px-6 sm:px-8">
+                        <summary class="flex min-h-14 cursor-pointer items-center justify-between gap-4 py-5 text-left text-base font-bold text-ink sm:text-lg">
+                            What tools does it replace?
+                            <i data-lucide="chevron-down" width="20" height="20" class="faq-chevron shrink-0 text-primary" aria-hidden="true"></i>
+                        </summary>
+                        <p class="pb-6 leading-relaxed text-muted">One Systeme.io account covers the work of ClickFunnels, Mailchimp, and Teachable — sales funnels, email marketing, websites, and online courses together, instead of paying for each tool separately.</p>
+                    </details>
 
-                <div class="grid grid-cols-3 p-4 border-b border-slate-100 items-center">
-                    <div class="font-medium">Mailchimp</div>
-                    <div class="text-center text-slate-600 line-through">$20/mo</div>
-                    <div class="text-center font-bold text-primary">$0/mo</div>
-                </div>
-
-                <div class="grid grid-cols-3 p-4 items-center">
-                    <div class="font-medium">HubSpot</div>
-                    <div class="text-center text-slate-600 line-through">$20+/mo</div>
-                    <div class="text-center font-bold text-primary">$0/mo</div>
+                    <details class="faq px-6 sm:px-8">
+                        <summary class="flex min-h-14 cursor-pointer items-center justify-between gap-4 py-5 text-left text-base font-bold text-ink sm:text-lg">
+                            What if I get stuck?
+                            <i data-lucide="chevron-down" width="20" height="20" class="faq-chevron shrink-0 text-primary" aria-hidden="true"></i>
+                        </summary>
+                        <p class="pb-6 leading-relaxed text-muted">Support is available 24/7, and the drag-and-drop editor makes it easy to build funnels and websites without code.</p>
+                    </details>
                 </div>
             </div>
+        </section>
 
-            <div class="mt-12 flex flex-col items-center w-full max-w-md mx-auto">
-                <a
-                    href="https://systeme.io/?sa=sa026732428704f7f89104d6c40e1fbcbc2a0f073a"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="btn-gpu w-full bg-primary hover:bg-primaryHover text-white font-semibold text-base sm:text-lg py-4 px-4 sm:px-8 rounded-lg shadow-lg hover:shadow-xl flex items-center justify-center min-h-[60px] whitespace-normal text-center"
-                >
-                    Get Started For Free
-                </a>
-                <span class="text-[10px] text-slate-600 mt-2">* (Partner Link)</span>
+        <!-- Final CTA -->
+        <section id="start" class="shell scroll-mt-24 pb-20 sm:pb-24" aria-labelledby="start-heading">
+            <div class="reveal relative overflow-hidden rounded-[2rem] bg-ink px-6 py-16 text-center text-paper shadow-lift sm:px-12 sm:py-20">
+                <div class="dot-grid-dark pointer-events-none absolute inset-0" aria-hidden="true"></div>
+                <span class="pointer-events-none absolute -right-4 top-1/2 hidden -translate-y-1/2 select-none font-serif text-[11rem] italic leading-none text-white/5 sm:block" aria-hidden="true">$0</span>
+
+                <div class="relative flex flex-col items-center">
+                    <h2 id="start-heading" class="max-w-2xl text-balance text-4xl font-extrabold tracking-[-0.03em] sm:text-5xl">
+                        Start free today.
+                        <span class="font-serif text-[1.1em] font-normal italic tracking-normal text-primary-light">Grow when you&rsquo;re ready.</span>
+                    </h2>
+                    <p class="mt-5 max-w-xl text-balance text-lg leading-relaxed text-paper/85">Create your free Systeme.io account and build your entire business for $0/mo — no credit card required.</p>
+
+                    <a
+                        href="https://systeme.io/?sa=sa026732428704f7f89104d6c40e1fbcbc2a0f073a"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn-light btn-gpu mt-10 w-full sm:w-auto sm:min-w-80"
+                    >
+                        Get your free account
+                        <i data-lucide="arrow-right" width="20" height="20" aria-hidden="true"></i>
+                    </a>
+                    <span class="partner-note partner-note-dark">* (Partner Link)</span>
+                </div>
             </div>
         </section>
     </main>
 
     <!-- Footer -->
-    <footer class="bg-slate-50 border-t border-slate-200 py-12 mt-12">
-        <div class="max-w-5xl mx-auto px-6 flex flex-col items-center text-center">
-            <nav class="flex flex-wrap justify-center gap-x-6 gap-y-2 mb-6" aria-label="Footer Navigation">
-                <a href="/privacy" class="text-sm text-slate-700 hover:text-slate-900 font-medium">Privacy Policy</a>
-                <a href="/terms" class="text-sm text-slate-700 hover:text-slate-900 font-medium">Terms of Service</a>
-                <a href="/contact" class="text-sm text-slate-700 hover:text-slate-900 font-medium">Contact Us</a>
+    <footer class="border-t border-line bg-cream">
+        <div class="shell flex flex-col items-center py-14 text-center">
+            <a href="/" aria-label="All In One System — home" class="inline-flex min-h-11 items-center rounded-full text-[22px] font-extrabold tracking-[-0.03em] text-ink">
+                systeme<span class="text-primary">.io</span>
+            </a>
+
+            <nav class="mt-4 flex flex-wrap items-center justify-center gap-1" aria-label="Footer Navigation">
+                <a href="/privacy" class="inline-flex min-h-11 items-center rounded-full px-4 text-sm font-semibold text-muted transition-colors hover:text-ink">Privacy Policy</a>
+                <a href="/terms" class="inline-flex min-h-11 items-center rounded-full px-4 text-sm font-semibold text-muted transition-colors hover:text-ink">Terms of Service</a>
+                <a href="/contact" class="inline-flex min-h-11 items-center rounded-full px-4 text-sm font-semibold text-muted transition-colors hover:text-ink">Contact Us</a>
             </nav>
 
-            <div class="space-y-4 max-w-4xl">
-                <p class="text-sm text-slate-700 font-semibold">
-                    &copy; 2026 All In One System. All Rights Reserved.
-                </p>
+            <p class="mt-6 text-sm font-semibold text-ink">&copy; 2026 All In One System. All Rights Reserved.</p>
 
-                <div class="text-[10px] text-slate-600 leading-relaxed space-y-3">
-                    <p>
-                        <strong>Affiliate & Platform Disclosure:</strong> This is an independent affiliate site and is not part of the official <a href="https://systeme.io/?sa=sa026732428704f7f89104d6c40e1fbcbc2a0f073a" target="_blank" rel="noopener noreferrer" class="underline hover:text-slate-800">Systeme.io</a> company. Some links on this page may be affiliate links, meaning we may receive a commission if you choose to make a purchase through them at no extra cost to you.
-                    </p>
-                    <p>
-                        <strong>Meta Disclaimer:</strong> This site is not a part of the Facebook website or Facebook Inc. Additionally, This site is NOT endorsed by Facebook in any way. FACEBOOK is a trademark of FACEBOOK, Inc.
-                    </p>
-                </div>
+            <div class="mt-8 max-w-3xl space-y-3 text-left text-xs leading-6 text-muted">
+                <p>
+                    <strong class="text-ink-soft">Affiliate &amp; Platform Disclosure:</strong> This is an independent affiliate site and is not part of the official <a href="https://systeme.io/?sa=sa026732428704f7f89104d6c40e1fbcbc2a0f073a" target="_blank" rel="noopener noreferrer" class="font-semibold text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">Systeme.io</a> company. Some links on this page may be affiliate links, meaning we may receive a commission if you choose to make a purchase through them at no extra cost to you.
+                </p>
+                <p>
+                    <strong class="text-ink-soft">Meta Disclaimer:</strong> This site is not a part of the Facebook website or Facebook Inc. Additionally, This site is NOT endorsed by Facebook in any way. FACEBOOK is a trademark of FACEBOOK, Inc.
+                </p>
             </div>
         </div>
     </footer>
 
     <script>
-        // Initialize Lucide icons after DOM is ready
         document.addEventListener('DOMContentLoaded', () => {
             if (window.lucide) {
                 lucide.createIcons();
             }
+
+            // Subtle scroll reveal; CSS renders the final state
+            // immediately under prefers-reduced-motion.
+            const items = document.querySelectorAll('.reveal');
+            if (!('IntersectionObserver' in window)) {
+                items.forEach((el) => el.classList.add('is-visible'));
+                return;
+            }
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+            items.forEach((el) => observer.observe(el));
         });
     </script>
 </body>
 </html>
-

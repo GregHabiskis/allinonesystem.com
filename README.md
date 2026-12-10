@@ -1,6 +1,18 @@
-# High-Performance Hosting & Server-Side Tracking Guide
+# All In One System — affiliate landing page
 
-This guide outlines the workflow for deploying your landing page while maintaining ultra-accurate data tracking using Stape.io (Server-Side GTM). By combining a static host like GitHub Pages or Netlify with Stape's data processing, you ensure lightning-fast performance, maximum ad-tracking accuracy, and the ability to bypass most ad-blockers.
+Static HTML + pre-compiled Tailwind CSS v4 (`src/input.css` → `dist/output.css`). JavaScript package management is **pnpm only**.
+
+## Current deployment: Cloudflare Worker (`allinonesystem.com`)
+
+> Puck + Payload were explicitly opted out for this project on 2026-12-10 (single-purpose static affiliate page; Payload would require a separate Next.js backend + Postgres). Do not add them without a new explicit decision.
+
+- **Worker:** `allinonesystem` — Workers Static Assets only (no Worker script logic, no bindings, no Pages).
+- **Custom domain:** `allinonesystem.com` (apex). This replaced the previous Netlify apex `A` records (`75.2.60.5`, `99.83.231.61`); Netlify no longer serves this domain.
+- **Build:** `pnpm install` then `pnpm run build:site` — rebuilds `dist/output.css` and stages `index.html`, `privacy/`, `terms/`, `contact/`, `systeme-io-favicon.svg`, and `dist/output.css` into `public/` (gitignored).
+- **Publish (guarded REST helper, account-pinned; the local management token never enters this repo):**
+  - First publish created the Worker with `deploy.py --publish --create-worker --assets public` attesting the exact repository, branch, and full commit SHA.
+  - Later publishes: capture the rollback baseline with `deploy.py --inspect`, then `deploy.py --publish --assets public --metadata worker.metadata.json --baseline <fingerprint>` plus the same source attestation for the new commit. Verify afterwards with `inspect_cloudflare.py live allinonesystem` and live HTTPS checks of `/`, `/privacy`, `/terms`, `/contact`.
+- **Git auto-deploy is intentionally NOT linked.** Workers Builds hosted deploys require a separately scoped `CF_DEPLOY_HOSTED_TOKEN` (dashboard-created, set as a masked Builds secret) plus per-commit approval variables baked into the Builds configuration; until those exist, every push would fail closed. Pushes to `main` therefore do **not** deploy — run the publish commands above for each release.
 
 ---
 
@@ -11,8 +23,8 @@ Because this workflow uses pre-compiled Tailwind CSS for maximum performance, yo
 ### Step 1: Build the CSS Locally
 *   Before committing your code, run the Tailwind build command in your terminal to generate the final CSS file:
     ```bash
-    npm install -D tailwindcss postcss autoprefixer
-    npm run build:css (npx tailwindcss -i ./src/input.css -o ./dist/output.css --minify)
+    pnpm install
+    pnpm run build:css   # tailwindcss -i ./src/input.css -o ./dist/output.css --minify
     ```
 *   *(Note: Ensure `dist/` is removed from your `.gitignore` so this compiled CSS file is successfully pushed to your repository)*.
 
@@ -32,9 +44,9 @@ Because this workflow uses pre-compiled Tailwind CSS for maximum performance, yo
 
 ---
 
-## Part 2: Hosting Options
+## Part 2: Hosting Options (superseded — see Cloudflare Worker above)
 
-Choose either Netlify or GitHub Pages to host your static site.
+The Netlify/GitHub Pages options below are historical. The site is hosted on the Cloudflare Worker described at the top of this file.
 
 ### Option A: Host on Netlify (Recommended for Custom Domains)
 *   Netlify is the most reliable way to host static landing pages and offers easier custom domain management.

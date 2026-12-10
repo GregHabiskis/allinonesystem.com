@@ -5,57 +5,104 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Us | All In One System</title>
     <meta name="description" content="Get in touch with the All In One System support team. We are here to help you with any questions or concerns.">
-    
+    <meta name="theme-color" content="#FAF7F2">
+
+    <script>document.documentElement.classList.add('js');</script>
+
     <!-- Favicons -->
     <link rel="icon" type="image/svg+xml" href="/systeme-io-favicon.svg">
     <link rel="alternate icon" href="/systeme-io-favicon.svg">
-    
+
+    <!-- Fonts: Plus Jakarta Sans (text) + Instrument Serif italic (accent) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
     <!-- Performance: Preload critical assets -->
     <link rel="preload" href="/dist/output.css" as="style">
     <link rel="preconnect" href="https://unpkg.com">
-    
+
     <!-- Pre-compiled Tailwind CSS (Purged & Minified) -->
     <link href="/dist/output.css" rel="stylesheet">
-    
+
     <!-- Lucide Icons (Optimized with defer) -->
     <script src="https://unpkg.com/lucide@latest" defer></script>
 </head>
-<body class="bg-slate-50 text-slate-900 font-sans antialiased min-h-screen flex flex-col">
-    <div class="max-w-2xl mx-auto px-6 py-12 flex-grow w-full">
-        <div class="flex justify-center mb-8">
-            <a href="/" aria-label="Home" class="flex items-center">
-                <span class="font-bold text-2xl tracking-tight text-[#0077cc]">systeme.io</span>
+<body class="bg-paper text-ink font-sans antialiased">
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <header class="sticky top-0 z-50 border-b border-line bg-paper/90 backdrop-blur-md">
+        <div class="shell flex min-h-16 items-center justify-between gap-4 py-2">
+            <a href="/" aria-label="All In One System — home" class="inline-flex min-h-11 items-center rounded-full text-[22px] font-extrabold tracking-[-0.03em] text-ink">
+                systeme<span class="text-primary">.io</span>
+            </a>
+
+            <nav aria-label="Primary" class="hidden items-center gap-1 md:flex">
+                <a href="/#benefits" class="inline-flex min-h-11 items-center rounded-full px-4 text-sm font-semibold text-muted transition-colors hover:text-ink">Benefits</a>
+                <a href="/#compare" class="inline-flex min-h-11 items-center rounded-full px-4 text-sm font-semibold text-muted transition-colors hover:text-ink">Compare</a>
+                <a href="/#faq" class="inline-flex min-h-11 items-center rounded-full px-4 text-sm font-semibold text-muted transition-colors hover:text-ink">FAQ</a>
+            </nav>
+
+            <a href="https://systeme.io/?sa=sa026732428704f7f89104d6c40e1fbcbc2a0f073a" target="_blank" rel="noopener noreferrer" class="btn-primary btn-primary-sm btn-gpu shrink-0">
+                Get free account
+                <i data-lucide="arrow-up-right" width="18" height="18" aria-hidden="true"></i>
             </a>
         </div>
-        <a href="/" class="text-primary hover:underline mb-8 inline-block font-medium">&larr; Back to Home</a>
-        
-        <div class="bg-white p-8 md:p-12 rounded-2xl shadow-sm border border-slate-200 text-center">
-            <div class="icon-placeholder w-16 h-16 bg-sky-100 text-primary rounded-full flex items-center justify-center mx-auto mb-6">
-                <i data-lucide="mail" width="32" height="32" aria-hidden="true"></i>
+    </header>
+
+    <main id="main" class="shell-narrow py-12 sm:py-16">
+        <a href="/" class="inline-flex min-h-11 items-center gap-2 rounded-full text-sm font-bold text-primary transition-colors hover:text-primary-hover">
+            <i data-lucide="arrow-left" width="18" height="18" aria-hidden="true"></i>
+            Back to Home
+        </a>
+
+        <div class="mt-6 rounded-[2rem] border border-line bg-surface p-8 text-center shadow-lift sm:p-12">
+            <div class="icon-chip mx-auto mb-6 !size-16 rounded-full">
+                <i data-lucide="mail" width="28" height="28" aria-hidden="true"></i>
             </div>
-            
-            <h1 class="text-3xl font-bold mb-4">Contact Us</h1>
-            <p class="text-slate-700 mb-8 text-lg">We are here to help. If you have any questions, concerns, or need assistance with our resources, please reach out to our support team.</p>
-            
-            <div class="bg-slate-50 rounded-xl p-6 mb-8 border border-slate-100">
-                <p class="text-sm text-slate-700 uppercase tracking-wider font-bold mb-2">Email Support</p>
-                <a href="mailto:support@allinonesystem.online" class="text-[13.3px] font-bold text-primary hover:text-primaryHover transition-colors break-all">
+
+            <h1 class="text-balance text-4xl font-extrabold tracking-[-0.03em] text-ink sm:text-5xl">Contact Us</h1>
+            <p class="mx-auto mt-4 max-w-md text-balance text-lg leading-relaxed text-muted">We are here to help. If you have any questions, concerns, or need assistance with our resources, please reach out to our support team.</p>
+
+            <div class="mt-10 rounded-3xl border border-line bg-cream px-6 py-8">
+                <p class="font-semibold text-muted">Email us any time</p>
+                <a href="mailto:support@allinonesystem.online" class="mt-2 inline-block break-all text-lg font-extrabold text-primary underline decoration-primary/40 underline-offset-4 transition-colors hover:text-primary-hover hover:decoration-primary sm:text-xl">
                     support@allinonesystem.online
                 </a>
             </div>
-            
-            <div class="flex items-center justify-center text-slate-700 space-x-2">
-                <i data-lucide="clock" width="20" height="20" aria-hidden="true"></i>
-                <p class="font-medium">All inquiries are handled within <span class="text-slate-900 font-bold">24-48 hours</span>.</p>
-            </div>
-        </div>
 
-        <div class="mt-12 text-center">
-            <p class="text-xs text-slate-600 font-semibold max-w-lg mx-auto">
-                This site is not a part of the Facebook website or Facebook Inc. Additionally, This site is NOT endorsed by Facebook in any way. FACEBOOK is a trademark of FACEBOOK, Inc.
+            <p class="mt-8 flex flex-wrap items-center justify-center gap-2 font-semibold text-ink-soft">
+                <i data-lucide="clock" width="20" height="20" class="text-primary" aria-hidden="true"></i>
+                All inquiries are handled within <span class="font-extrabold text-ink">24-48 hours</span>.
             </p>
         </div>
-    </div>
+
+        <p class="mx-auto mt-10 max-w-lg text-center text-xs font-semibold leading-6 text-muted">
+            This site is not a part of the Facebook website or Facebook Inc. Additionally, This site is NOT endorsed by Facebook in any way. FACEBOOK is a trademark of FACEBOOK, Inc.
+        </p>
+    </main>
+
+    <footer class="border-t border-line bg-cream">
+        <div class="shell flex flex-col items-center py-14 text-center">
+            <a href="/" aria-label="All In One System — home" class="inline-flex min-h-11 items-center rounded-full text-[22px] font-extrabold tracking-[-0.03em] text-ink">
+                systeme<span class="text-primary">.io</span>
+            </a>
+
+            <nav class="mt-4 flex flex-wrap items-center justify-center gap-1" aria-label="Footer Navigation">
+                <a href="/privacy" class="inline-flex min-h-11 items-center rounded-full px-4 text-sm font-semibold text-muted transition-colors hover:text-ink">Privacy Policy</a>
+                <a href="/terms" class="inline-flex min-h-11 items-center rounded-full px-4 text-sm font-semibold text-muted transition-colors hover:text-ink">Terms of Service</a>
+                <a href="/contact" class="inline-flex min-h-11 items-center rounded-full px-4 text-sm font-semibold text-muted transition-colors hover:text-ink">Contact Us</a>
+            </nav>
+
+            <p class="mt-6 text-sm font-semibold text-ink">&copy; 2026 All In One System. All Rights Reserved.</p>
+
+            <div class="mt-8 max-w-3xl space-y-3 text-left text-xs leading-6 text-muted">
+                <p>
+                    <strong class="text-ink-soft">Affiliate &amp; Platform Disclosure:</strong> This is an independent affiliate site and is not part of the official <a href="https://systeme.io/?sa=sa026732428704f7f89104d6c40e1fbcbc2a0f073a" target="_blank" rel="noopener noreferrer" class="font-semibold text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">Systeme.io</a> company. Some links on this page may be affiliate links, meaning we may receive a commission if you choose to make a purchase through them at no extra cost to you.
+                </p>
+            </div>
+        </div>
+    </footer>
 
     <script>
         document.addEventListener('DOMContentLoaded', () => {
