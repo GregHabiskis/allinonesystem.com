@@ -2,6 +2,8 @@
 
 Static HTML + pre-compiled Tailwind CSS v4 (`src/input.css` → `dist/output.css`). JavaScript package management is **pnpm only**.
 
+![Preview](preview.png)
+
 ## Current deployment: Cloudflare Worker (`allinonesystem.com`)
 
 > Puck + Payload were explicitly opted out for this project on 2026-12-10 (single-purpose static affiliate page; Payload would require a separate Next.js backend + Postgres). Do not add them without a new explicit decision.
