@@ -16,7 +16,9 @@ mkdirSync(join(out, 'contact'), { recursive: true });
 
 const files = [
   'index.html',
-  'systeme-io-favicon.svg',
+  'favicon.svg',
+  'robots.txt',
+  'sitemap.xml',
   join('dist', 'output.css'),
   join('privacy', 'index.html'),
   join('terms', 'index.html'),

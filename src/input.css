@@ -13,26 +13,27 @@
 
 @theme {
   /* Surfaces */
-  --color-paper: #faf7f2;
+  --color-paper: #f8f6f2;
   --color-surface: #ffffff;
   --color-cream: #f2eee6;
 
   /* Ink */
-  --color-ink: #16191d;
-  --color-ink-soft: #39424d;
-  --color-muted: #525963;
+  --color-ink: #0f172a;
+  --color-ink-soft: #1e293b;
+  --color-muted: #475569;
   --color-sand: #d8d2c4;
 
   /* Hairlines */
-  --color-line: #e7dfd1;
+  --color-line: #e6dfd2;
   --color-line-strong: #d9d0bf;
 
-  /* Systeme blue, deepened from #0077cc so white text on it passes AA
-     (white on #0063ab = 6.2:1; #0063ab on paper = 5.8:1). */
-  --color-primary: #0063ab;
-  --color-primary-hover: #004f8a;
-  --color-primaryHover: #004f8a;
-  --color-primary-soft: #eaf3fa;
+  /* Primary blue #0066FF for CTA fills (white on #0066FF ≈ 4.9:1, AA);
+     #0047B3 for small blue text on light surfaces (≈ 7:1, AA). */
+  --color-primary: #0066ff;
+  --color-primary-hover: #0052cc;
+  --color-primaryHover: #0052cc;
+  --color-primary-strong: #0047b3;
+  --color-primary-soft: #eef4ff;
   --color-primary-light: #9cc8ee;
 
   /* Type */
@@ -58,13 +59,13 @@
   }
 
   ::selection {
-    background-color: #cfe4f3;
-    color: #16191d;
+    background-color: #dce9ff;
+    color: #0f172a;
   }
 
   /* One visible focus language everywhere, keyboard-first */
   :focus-visible {
-    outline: 2px solid #0063ab;
+    outline: 2px solid #0066ff;
     outline-offset: 3px;
   }
 
@@ -93,6 +94,7 @@
   .btn-primary:hover {
     @apply bg-primary-hover shadow-lift;
     transform: translateY(-1px);
+    box-shadow: 0 16px 36px -12px rgb(0 102 255 / 0.5);
   }
   .btn-primary:active {
     transform: translateY(0) scale(0.99);
@@ -121,6 +123,18 @@
   /* Kept from the previous stylesheet: gentle press physics on CTAs */
   .btn-gpu {
     @apply transition duration-200 ease-out will-change-transform;
+  }
+
+  /* Mobile sticky bottom CTA: hidden until JS reveals it past the hero.
+     Visibility (not just transform) keeps it out of the tab order when hidden. */
+  .mobile-sticky-cta {
+    transform: translateY(110%);
+    visibility: hidden;
+    transition: transform 0.25s ease-out, visibility 0.25s;
+  }
+  .mobile-sticky-cta.is-visible {
+    transform: translateY(0);
+    visibility: visible;
   }
 
   /* "(Partner Link)" note that sits under every affiliate CTA */
