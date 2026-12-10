@@ -203,6 +203,21 @@
     transform: translateY(0);
   }
 
+  /* Mobile menu panel: brief drop-in (killed by reduced-motion below) */
+  @keyframes panel-in {
+    from {
+      opacity: 0;
+      transform: translateY(-6px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  .mobile-panel {
+    animation: panel-in 0.18s ease-out both;
+  }
+
   /* FAQ: native <details>, custom chevron, no marker */
   .faq summary {
     list-style: none;
